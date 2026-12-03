@@ -8,8 +8,8 @@ A private, browser-based workspace for turning screenshots and photos into PDFs 
 - A3, A4, A5, US Letter, Legal, square and custom page sizes (25–1000 mm).
 - Portrait/landscape per page, margins and an apply-to-all option.
 - One, two, four or six photos per page, plus free positioning and resizing.
-- Drag photos to a chosen page; natural filename sorting and automatic arrangement.
-- Add, duplicate, reorder and delete pages; rotate individual photos.
+- Drag photos to a chosen page or move selected items between pages; natural filename sorting and automatic arrangement.
+- Add, duplicate, reorder and delete pages; rotate individual photos and imported PDF content.
 - Add movable/resizable text, highlights and visual cover areas.
 - Undo/redo for document edits, optional page numbering and selected-page export.
 - Custom PDF filenames and three image-quality levels.
